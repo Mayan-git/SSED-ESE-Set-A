@@ -34,6 +34,12 @@ prometheus:
             target_label: service
 
 grafana:
+  # generous liveness delay: first start runs DB migrations, slow on small local clusters
+  livenessProbe:
+    httpGet: { path: /api/health, port: 3000 }
+    initialDelaySeconds: 300
+    timeoutSeconds: 30
+    failureThreshold: 20
   adminUser: admin
   adminPassword: admin123
   defaultDashboardsEnabled: false
