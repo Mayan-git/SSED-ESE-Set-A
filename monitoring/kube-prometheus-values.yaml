@@ -65,7 +65,7 @@ grafana:
                 team: bookstore
               annotations:
                 summary: "HTTP 5xx error rate is above 5% on the bookstore backend"
-                description: "5xx error rate = {{ $values.ERR_PCT.Value }}% at {{ $values.REQ_RATE.Value }} req/s (threshold 5%, min traffic 0.05 req/s)."
+                description: "5xx error rate above 5% for 2 minutes while serving more than 0.05 req/s of user traffic. Check backend logs: kubectl -n bookstore logs deploy/backend"
               data:
                 # A: 5xx error percentage (Prometheus /metrics scrapes excluded = real user traffic only)
                 - refId: A

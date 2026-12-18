@@ -18,7 +18,7 @@ spec:
     spec:
       containers:
         - name: backend
-          image: dockerhub-username/bookstore-backend:1.0.0
+          image: mayan14/bookstore-backend:1.0.0
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
