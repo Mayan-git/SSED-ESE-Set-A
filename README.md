@@ -4,8 +4,8 @@
 
 | | |
 |---|---|
-| **Student Name** | `<YOUR NAME>` |
-| **University Roll No.** | `<YOUR ROLL NUMBER>` |
+| **Student Name** | Mayan Prajapati |
+| **University Roll No.** | 2400291520150 |
 | **Forked Repository** | https://github.com/Mayan-git/SSED-ESE-Set-A |
 | **Original Repository** | https://github.com/atindeRR/SSED-ESE-Set-A |
 | **Cluster** | Kind (Kubernetes v1.37, single node `ssed-control-plane`) |
