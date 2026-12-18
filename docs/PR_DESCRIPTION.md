@@ -1,7 +1,7 @@
 ## SSED ESE Set A: Online Bookstore on Kubernetes (Deployment & Monitoring)
 
-**Name:** <YOUR NAME>
-**University Roll No.:** <YOUR ROLL NUMBER>
+**Name:** Mayan Prajapati
+**University Roll No.:** 2400291520150
 **Forked repo:** https://github.com/Mayan-git/SSED-ESE-Set-A
 
 ### Deployment details
